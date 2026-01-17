@@ -74,8 +74,8 @@ A backend system for uploading files and processing them with OpenAI, built with
 # Redis
 redis-server
 
-# ChromaDB (optional)
-docker run -p 8000:8000 chromadb/chroma
+# ChromaDB - install via cli (optional)
+chroma run --path ./chroma
 
 # LLM (e.g., LM Studio on port 1234)
 ```
